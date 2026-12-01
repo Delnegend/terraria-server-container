@@ -10,7 +10,7 @@ cp serverconfig.txt.example serverconfig.txt
 # Edit serverconfig.txt to set world path, port, password, and max players
 ```
 
-3. Ensure the required network exists or adjust `docker-compose.yml`:
+3. Ensure the required network exists or adjust `compose.yml`:
 
 ```bash
 docker network create web-tailscale || true
